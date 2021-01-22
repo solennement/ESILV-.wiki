@@ -1,3 +1,2 @@
 Welcome to the ESILV- wiki!
-
-[_TOC_]
+<TOC>
